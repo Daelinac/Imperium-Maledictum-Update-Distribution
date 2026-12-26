@@ -3,5 +3,5 @@
   "projectId": "imperium-maledictum-pf200",
   "channel": "stable",
   "releaseId": "pf200-hf11.1-crc32-2026.12.26",
-  "distributionCommit": "REPLACE_WITH_40_CHAR_COMMIT_SHA"
+  "distributionCommit": "55349d79367a6a684c964bd0c4ec29c6a77c5a30"
 }
