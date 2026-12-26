@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "projectId": "imperium-maledictum-pf200",
+  "channel": "stable",
+  "releaseId": "pf200-hf11.1-centered-fields-2026.12.27",
+  "runtimes": [
+    {
+      "role": "LIST1",
+      "path": "Lists/List1.lua",
+      "bytes": 764646,
+      "sha256": "f6b28b7f5c5d9e6c66aa7ac0d8e78f1017458b947f8668202dac0aaf5923ad6e",
+      "crc32": "b3c8c69f"
+    },
+    {
+      "role": "LIST2",
+      "path": "Lists/List2.lua",
+      "bytes": 3490865,
+      "sha256": "631e0dd95085f28f86427f6edda1e0033f4ea3cfe44e39a1a0c31ee39fae965e",
+      "crc32": "dc7da64d"
+    },
+    {
+      "role": "NPC",
+      "path": "Lists/NPC List.lua",
+      "bytes": 464627,
+      "sha256": "c333451de5f70480c9fc15cd0af5357cbd266dd3d99ab60148192554d09ae6fd",
+      "crc32": "8f325614"
+    },
+    {
+      "role": "MASTER",
+      "path": "Lists/Master List.lua",
+      "bytes": 4276936,
+      "sha256": "1d097cda3a64c12b3f7053084086e4fa6680e64186d880a8e8e6361d5033e72a",
+      "crc32": "bc9e8ca1"
+    }
+  ]
+}
