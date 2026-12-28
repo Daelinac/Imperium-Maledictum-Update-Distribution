@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "projectId": "imperium-maledictum-pf200",
   "channel": "stable",
-  "releaseId": "pf200-hf11.1-corruption-2026.12.28",
-  "distributionCommit": "8e98115b24554e98272760cbbd06c1338c6cb2a1"
+  "releaseId": "pf200-hf11.1-armour-upgrades-2026.12.29",
+  "distributionCommit": "abbeeae605ed0ffe25970fe117de95fcac4635e0"
 }
