@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "projectId": "imperium-maledictum-pf200",
+  "channel": "stable",
+  "releaseId": "pf200-hf11.1-psychic-2027.01.02",
+  "runtimes": [
+    {
+      "role": "LIST1",
+      "path": "Lists/List1.lua",
+      "bytes": 812001,
+      "sha256": "522aa72082dede4d009082afe4c2d1b50b72046de61af0fc6ca47684977ce20c",
+      "crc32": "158d4784"
+    },
+    {
+      "role": "LIST2",
+      "path": "Lists/List2.lua",
+      "bytes": 3849345,
+      "sha256": "b351507502d9231e5a1e0959e2d640617f905f8ca19354ad567c1a1be7ce6d06",
+      "crc32": "ecc14684"
+    },
+    {
+      "role": "NPC",
+      "path": "Lists/NPC List.lua",
+      "bytes": 488106,
+      "sha256": "a80b4b94f3a4f7bb7de5f08a71c2c05e0860759a9b745e69fca2663966dc5989",
+      "crc32": "05a5e99a"
+    },
+    {
+      "role": "MASTER",
+      "path": "Lists/Master List.lua",
+      "bytes": 4772940,
+      "sha256": "6d05467637e488174329b6f737bfb5a3341be7482b611b8b7c89a0a76b4c5b17",
+      "crc32": "612b0408"
+    }
+  ]
+}
