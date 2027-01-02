@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "projectId": "imperium-maledictum-pf200",
   "channel": "stable",
-  "releaseId": "pf200-hf11.1-psychic-2027.01.02",
-  "distributionCommit": "24f166d0cbce4e91850168d77b3ddf483043de96"
+  "releaseId": "pf200-hf11.1-acceptance-2027.01.02",
+  "distributionCommit": "fd953e8d62a18a5aa21377161f8549dadcb49813"
 }
